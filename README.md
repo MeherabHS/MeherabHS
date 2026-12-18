@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://meherabhs.netlify.app">
+  <a href="https://meherabhs.pages.dev">
     <img src="meherab.png" alt="Meherab Hossain Shafin" width="100%" />
   </a>
 </p>
 
 ## Meherab Hossain Shafin
 
-**Software Engineering undergraduate at Daffodil International University (CGPA 3.80/4.00, Dean's List) · Junior Data and Research Associate at RMCL · Dhaka, Bangladesh**
+**Software Engineering undergraduate at Daffodil International University (DIU; CGPA 3.80/4.00, Dean's List) · Junior Data and Research Associate at RMCL · Dhaka, Bangladesh**
 
 I build forecasting and decision-support systems for public health and energy, and I care about evaluating them honestly: rolling-origin validation, strong baselines, calibrated uncertainty and reproducible code. My research asks when added complexity actually improves a forecast, and my engineering work turns models into systems people can use.
 
-[Portfolio](https://meherabhs.netlify.app) · [LinkedIn](https://www.linkedin.com/in/meherab-hossain-3b3416403/) · [Email](mailto:meherabhossainshafin@gmail.com)
+[Portfolio](https://meherabhs.pages.dev) · [LinkedIn](https://www.linkedin.com/in/meherab-hossain-3b3416403/) · [Email](mailto:meherabhossainshafin@gmail.com)
 
 ---
 
@@ -57,6 +57,7 @@ M. H. Shafin · *Research Square preprint*, 2026 · [doi:10.21203/rs.3.rs-928580
 
 ## Honours
 
+- Oral presentation, 11th International Public Health Conference 2026, organised by Public Health Foundation Bangladesh, Dhaka, 11–12 December 2026: *DengueOps AI: Governed, Human-Accountable Model Selection for Two-Week-Ahead Dengue Forecasting Using DGHS Surveillance Data in Dhaka Division, Bangladesh* · [case study](https://meherabhs.pages.dev/projects/dengueops-ai)
 - Dean's List Award, Spring 2026, Faculty of Science and Information Technology, DIU
 - Certificate of Achievement, DIU Research Poster Presentation, 2026
 - Runner-up, 6th AUSTDC Nationals, 2024
