@@ -10,7 +10,7 @@
 
 I build forecasting and decision-support systems for public health and energy, and I care about evaluating them honestly: rolling-origin validation, strong baselines, calibrated uncertainty and reproducible code. My research asks when added complexity actually improves a forecast, and my engineering work turns models into systems people can use.
 
-[Portfolio](https://meherabhs.pages.dev) · [LinkedIn](https://www.linkedin.com/in/meherab-hossain-3b3416403/) · [Email](mailto:meherabhossainshafin@gmail.com)
+[Portfolio](https://meherabhs.pages.dev) · [LinkedIn](https://www.linkedin.com/in/meherabhossainshafin/) · [Email](mailto:meherabhossainshafin@gmail.com)
 
 ---
 
